@@ -1,4 +1,4 @@
-Currently Contributing to [Javelin](https://github.com/getjavelin), [FernAI](https://www.fernlabs.ai/) & [Programming machine learning](https://github.com/ankumar/awesome-llm-architectures)  
+Currently Contributing to [Highflame](https://github.com/highflame-ai), [FernAI](https://www.fernlabs.ai/) & [Programming machine learning](https://github.com/ankumar/awesome-llm-architectures)  
   
 Previously:
 - PYMNTS/ Blackhawk Network
