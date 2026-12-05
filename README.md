@@ -1,4 +1,4 @@
-- [Highflame](https://github.com/highflame-ai)
+- [HighflameAI](https://github.com/highflame-ai)
 - [FernAI](https://www.fernlabs.ai/)
 - PYMNTS/ Blackhawk Network
 - ECOMM/ Walmart Labs (Walmart Global Tech)
