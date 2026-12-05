@@ -1,4 +1,3 @@
-History:
 - [Highflame](https://github.com/highflame-ai)
 - [FernAI](https://www.fernlabs.ai/)
 - PYMNTS/ Blackhawk Network
