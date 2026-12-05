@@ -1,7 +1,6 @@
-Currently Contributing to [FernAI](https://www.fernlabs.ai/)  
-  
-Previously:
+History:
 - [Highflame](https://github.com/highflame-ai)
+- [FernAI](https://www.fernlabs.ai/)
 - PYMNTS/ Blackhawk Network
 - ECOMM/ Walmart Labs (Walmart Global Tech)
 - RTC(Real-Time Communication) for the Web
