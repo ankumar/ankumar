@@ -1,6 +1,7 @@
-Currently Contributing to [Highflame](https://github.com/highflame-ai), [FernAI](https://www.fernlabs.ai/) & [Programming machine learning](https://github.com/ankumar/awesome-llm-architectures)  
+Currently Contributing to [FernAI](https://www.fernlabs.ai/)  
   
 Previously:
+- [Highflame](https://github.com/highflame-ai)
 - PYMNTS/ Blackhawk Network
 - ECOMM/ Walmart Labs (Walmart Global Tech)
 - RTC(Real-Time Communication) for the Web
